@@ -1,0 +1,9 @@
+You are given photographs (overlapping crops, top to bottom) of one column of an 18th-century French cipher table (a "nomenclator" for deciphering).
+Each entry is a number followed by its plaintext value: a letter, a syllable, a word, a name or a phrase, sometimes with alternative endings separated by commas (e.g. "est, es" or "autre, s, ment"). Some entries are blank.
+Task: transcribe every entry you can see, one per line, as: number<TAB>value
+Rules:
+- Read only from the images. Do not guess from patterns or from what a cipher table usually contains.
+- The script is 18th-century French handwriting: the long s looks like f or J; distinguish it from f by the crossbar. Write it as s.
+- If a letter is unclear, write your best reading and add ?; if you hesitate between two readings, write both as a/b.
+- If an entry is blank, write the number with an empty value. If an entry appears in two overlapping crops, write it once.
+- Output plain text only, the lines in numeric order. Do not run any commands. Answer directly.

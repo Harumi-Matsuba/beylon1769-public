@@ -1,0 +1,12 @@
+You are given 4 photographs (crops) of an 18th-century letter written entirely in numbers separated by points.
+Image 1 = page 1 top, Image 2 = page 1 bottom (overlaps image 1 by several lines), Image 3 = page 2 left part, Image 4 = page 2 right part (overlaps image 3; the lines continue from image 3 into image 4).
+Task: transcribe every number exactly as written, line by line, for each image separately.
+Rules:
+- Read only from the images. Do not guess from patterns; if a digit is unclear, write ? for that digit.
+- Output plain text only, in this form:
+IMAGE 1
+<line>: n n n n ...
+IMAGE 2
+...
+- Ignore the "42." heading, the pencil "22 a", and the stroke after the last number.
+Do not run any commands. Answer directly.

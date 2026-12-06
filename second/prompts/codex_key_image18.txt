@@ -1,0 +1,8 @@
+You are given photographs (overlapping crops, left to right along one horizontal band) of an 18th-century French cipher table (a "chiffre à chiffrer"): plaintext entries in alphabetical order, each followed by its number. A plaintext value is a letter, a syllable, a word, a name or a phrase, sometimes with alternative endings separated by commas.
+Task: transcribe every entry you can see as: number<TAB>value  (one entry per line; put the number first even though in the table it is written after the word).
+Rules:
+- Read only from the images. Do not guess from patterns or from what a cipher table usually contains.
+- The script is 18th-century French handwriting: the long s looks like f or J; write it as s.
+- If a letter or digit is unclear, write your best reading and add ?; if you hesitate between two readings, write both as a/b.
+- If an entry appears in two overlapping crops, write it once. Ignore headings and notes that are not entries.
+- Output plain text only, sorted by number. Do not run any commands. Answer directly.

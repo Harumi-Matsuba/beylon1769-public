@@ -1,0 +1,15 @@
+You are given photographs (crops) of an 18th-century letter written entirely in numbers separated by points.
+The images are crops of the same letter, in reading order. Some crops of the same page overlap (a "bottom" crop repeats several lines of the "top" crop; a "left" and "right" crop are two different pages of an opening). Transcribe each image separately and completely, even where it repeats lines from another image.
+Task: transcribe every number exactly as written, line by line, for each image separately.
+Rules:
+- Read only from the images. Do not guess from patterns; if a digit is unclear, write ? for that digit.
+- A number that is struck out: write it as [x NNN]. A number written small above the line (an insertion): write it as {NNN NNN} at the place where it is inserted.
+- A line that is cut off at the top or bottom edge of the crop so that its digits cannot be read: skip it.
+- Ignore headings (letter numbers such as "39."), pencil marks such as "22 a", page numbers in the corner, and strokes after the last number.
+- Output plain text only, in this form:
+IMAGE 1
+1: n n n n ...
+2: n n n ...
+IMAGE 2
+...
+Do not run any commands. Answer directly.
