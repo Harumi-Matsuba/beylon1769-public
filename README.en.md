@@ -38,7 +38,7 @@ The volume cover says "36–42 Lettres du Duc de Choiseul", but nos. 38–41 are
 | 41 | abbé du Prat (inferred) | spring 1771 (inferred) | Breteuil left him the cipher on leaving The Hague; Breteuil is in the King's favour despite Choiseul's fall; "unforeseen events" in Sweden; the new minister d'Usson; the secretary Barthélemy |
 | 42 | (unsigned) | while Choiseul was in office (before Dec 1770), inferred | Choiseul has agreed that Beylon may come to Paris when he wishes, travel paid; take the baths as a pretext |
 
-Full text: [docs/READING.en.md](docs/READING.en.md).
+Full text: [docs/READING.en.md](docs/READING.en.md); English translation: [docs/TRANSLATION.en.md](docs/TRANSLATION.en.md).
 
 ## System and keys
 - Nos. 38–41: a nomenclator, numbers 1–1200 for words, syllables, letters, names and phrases. Looked up in the number → plaintext table of F 474 image 24.
@@ -67,7 +67,8 @@ A person chose the material and decided to publish; no person checked the transc
 ## Files
 - `data/transcription/no38.txt` … `no42.txt`: the numbers of each letter (one line per line of the letter)
 - `data/key/f474_image24.tsv`, `f474_image18.tsv`: the key tables
-- `docs/READING.en.md` (readings), `docs/METHOD.en.md` (method and figures), `docs/OPEN.en.md` (open points), `SOURCES.en.md`
+- `data/decrypt/no38.txt` … `no42.txt`: each line of the ciphertext with the table value of every group (`src/make_decrypt.py`)
+- `docs/READING.en.md` (readings), `docs/TRANSLATION.en.md` (English translation), `docs/METHOD.en.md` (method and figures), `docs/OPEN.en.md` (open points), `SOURCES.en.md`
 - `second/`: the second transcriptions (letters and tables) and the prompts
 - `src/`: lookup, counting, comparison and controls. For the controls run `sh src/get_corpus.sh` first (French texts). Tests: `python3 -m unittest discover -s tests`
 

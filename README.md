@@ -38,7 +38,7 @@ Daniel Bourdeau の未解決の暗号の台帳（dbourdeau/cyphersolver）は、
 | 41 | abbé du Prat とみる（推定） | 1771年の春とみる（推定） | Breteuil が La Haye を去るとき暗号を du Prat に残したこと。Choiseul の失脚後も Breteuil が王の信を得ていること。スウェーデンの「思いがけない出来事」。新任の公使 d'Usson、書記官 Barthélemy |
 | 42 | （署名なし） | Choiseul 在職中（1770年12月より前）とみる | Choiseul の同意を得たので、望むときにパリへ来てよい。旅費は払われる。湯治を口実にせよ |
 
-全文は [docs/READING.md](docs/READING.md)。
+全文は [docs/READING.md](docs/READING.md)、英訳は [docs/TRANSLATION.en.md](docs/TRANSLATION.en.md)。
 
 ## 方式と鍵
 - nos. 38〜41：1〜1200 の番号に、語・音節・文字・人名・句を割り当てた表（ノメンクラトール）。F 474 画像 24 の「数→平文」の表で引く。
@@ -67,7 +67,8 @@ Daniel Bourdeau の未解決の暗号の台帳（dbourdeau/cyphersolver）は、
 ## ファイル
 - `data/transcription/no38.txt` 〜 `no42.txt`：本文の数字（1行が手紙の1行）
 - `data/key/f474_image24.tsv`・`f474_image18.tsv`：鍵の表
-- `docs/READING.md`：読み下し。`docs/METHOD.md`：方法と数字。`docs/OPEN.md`：未解決。`SOURCES.md`：資料
+- `data/decrypt/no38.txt` 〜 `no42.txt`：暗号文の行ごとに、各群の表の値を並べたもの（`src/make_decrypt.py`）
+- `docs/READING.md`：読み下し。`docs/TRANSLATION.en.md`：英訳。`docs/METHOD.md`：方法と数字。`docs/OPEN.md`：未解決。`SOURCES.md`：資料
 - `second/`：2回目の書き起こし（本文・表）と、Codex に渡した依頼文
 - `src/`：引く・数える・比べる・対照の道具。対照は `sh src/get_corpus.sh` で仏語のテキストを取ってから。`python3 -m unittest discover -s tests`
 
