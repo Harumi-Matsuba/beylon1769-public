@@ -6,30 +6,35 @@ English: [OPEN.en.md](OPEN.en.md)
 数は表の番号、その後が表の値。前後の文は `READING.md`。
 
 - **no. 38**
-  - [ ] 31群：1047、769、133 circonstance、3 correspondant、845 refus、30 di、987 jusque、74 e、636 est、87 du、1152 res、822 ho、487 personne、245 ses、874 ition、743 x、579 quel、240 e、765 pro、638 v、80 ve、765 pro、107 cour、685 se、1136 les、652 ten、368 g?、40 je、436 nécessité、804 fa、240 e
+  - [ ] 25群：1047、769、3 correspondant、30 di、987 jusque、74 e、87 du、822 ho、487 personne、245 ses、874 ition、743 x、579 quel、240 e、765 pro、638 v、80 ve、765 pro、107 cour、685 se、1136 les、652 ten、40 je、804 fa、240 e
   - { } 6群：878 in ×3、818 in ×2、1167 M.
 - **no. 39**
-  - [ ] 18群：1047、769、614 Madrid、346 plu、410 ma、437 pi、1188 ment、553 he、494 sans、1152 res、357 import、320 délibre、501 attention、167 ble、30 di、484 ger、79 sensible、695 j'ay
+  - [ ] 9群：1047、769、614 Madrid、346 plu、410 ma、494 sans、1152 res、79 sensible、695 j'ay
   - { } 3群：818 in ×2、878 in
 - **no. 40**
-  - [ ] 8群：1047、20 rent、463 op、173 r、1160 bien、61 seur、1185 tion、705 ra
+  - [ ] 6群：1047、20 rent、463 op、173 r、1160 bien、1185 tion
   - { } 1群：818 in
 - **no. 41**
-  - [ ] 39群：冒頭の8群（1040 ce、73 Flandre、88 Hollande、143 M. le Cte de Modène、97 ex、1014 Venise、37 satisfa、886 difficil。区切りの印がなく、平文の前置きか空字か分からない）、213 manifeste、418 précaution、769、963 qua、256 Westph.、22 zi、1026 M. le Cte de Broglie、945 idée、984 veu、74 e、26 tout、859 com、947 bas、1132 vont、585 quatre、196 et、38 nt、64 il、620 dans、990 l ×2、525 es ×2、1006 Saison、948 fort、350 va、134 asses、11 general、874 ition、355 verité、1164 sur
-  - { } 18群：Vrillière の綴り（301 975 150 987 263 74）、1048 b、267 re、263 er、1167 M. ×2、507 ae、818 in、704 peu ×2、boudez（163 bo 758 v? 50 des）
+  - [ ] 38群：冒頭の8群（1040 ce、73 Flandre、88 Hollande、143 M. le Cte de Modène、97 ex、1014 Venise、37 satisfa、886 difficil。区切りの印がなく、平文の前置きか空字か分からない）、213 manifeste、418 précaution、769、963 qua、256 Westph.、22 zi、1026 M. le Cte de Broglie、945 idée、984 veu、74 e、26 tout、859 com、947 bas、1132 vont、585 quatre、196 et、38 nt、64 il、990 l ×2、525 es ×2、1006 Saison、948 fort、350 va、134 asses、11 general、874 ition、355 verité、1164 sur
+  - { } 18群：Vrillière の綴り（301 975 150 987 263 74）、1048 b、267 re、263 er、1167 M. ×2、507 ae、818 in、704 peu ×2、boudez（163 bo 758 v 50 des）
 - **no. 42**
   - [ ] 3群：841 Decembre（表の最後の番号）、770 zé?（autorisé の所）、812 r（「j'en ai [r] ouvert」）
   - { } 1群：488 Louis（au p{lus} tôt）
 
 ## 表の値で残っていること
 - 1047（38〜40 の書き出し）：表では空欄。769（年の数字の所）：表では m。
-- 368：画像は飾りのある C か G。文脈（intercepté・suppose）は p を求める。
 - 378：文脈は quittant で、表の値（p）も2つ目の読み（r）も合わない。
 - 1167：表では est,es。書き手は M. に使っているとみる（1166 が m）。推定として扱う。
 - 488：表では Louis、文脈は plus（no. 42）。770：表で読めない（autorisé の所）。
-- 画像 24 の表の値のうち、2つの独立の読みと割れて画像を見ていないもの：9・683・761・1104。ほかに、片方の読みとだけ割れたもの（`python3 src/compare_key.py image24 second/key_*/image24_col*.tsv` で一覧が出る）。
+- 画像 24 の表の 9・683・761・1104 と、? の付いていた 261・291・301・364・368・557・642・758・813・1016 は、2026年12月7日に画像 22 の字順の鍵で確かめた（README の「公開後の照合」）。ほかに ? の残る値と、片方の独立の読みとだけ割れた値は、`python3 src/compare_key.py image24 second/key_*/image24_col*.tsv` で一覧が出る。
+- 1044：画像 24 でも画像 22 の quoi の行でも quoi。ただし画像 22 の P の箱にも 1044 がある。本文では quoi で通る。
 
 ## 本文の書き起こしで残っていること
+- 2026年12月7日の照合で直さなかった 25か所（位置は群の通し番号。読みは、こちらの書き起こし／Dudout／Beling／画像の切り抜きでの Claude／Codex の順）：
+  - 提案された直しを Claude と Codex の両方では確かめられなかった 10か所：38-182「3」（Dudout と Beling は下の紙の字とみる。Claude も紙の端の外とみた。Codex は 3 を読み、位置には触れていない）、38-1016 804/814/8?4/814/804、39-398 695/699/697/697/695、41-60 418/818/818/818/418、41-223 945/985/985/985/945、41-393 267/287/287/287/247、41-431 1158/1188/1188/1188/1144、41-545 525/825/825/825/425、41-674 525/825/825/825/425、41-773 874/878/[8?]78/[8/0]78/[8/?]74。no. 41 の書き手の 8 は輪のある形で、Codex は切り抜きではこれを 4 と読む（ページ全体を読んだ最初の回では 985・1188・825 と読んでいた）。
+  - Beling がこちらの値を支持した 9か所：38-384 713、38-501 173、38-634 773、38-744 579、38-1058 133、39-191 1189、40-37 173（Codex は 177）、40-182 463、41-551 315（Dudout は 815）。このうち 38-501・38-1058・39-191・40-37・41-551 は、Claude も画像で決めきれなかった。
+  - Beling も不確かとした 5か所：38-450 87/81、38-654 487/481、40-2 20/2、40-278 346/946（Codex 246）、41-81 263/283。
+  - no. 41 の 727〜731「910 1143 1007 638 604」は、画像 182 の末尾と画像 183 の頭に2回ある（ページ送りの繰り返し）。書き起こしは両方を残し、読みでは1回と数える。
 - Codex と Sonnet の書き起こしが割れた所のうち、39・40 の大半と 41 の一部は、画像で見ていない（`python3 src/compare_body.py second/body_codex/no39.txt second/body_sonnet/no39.txt -v`）。
 - no. 42 の 12行目6群目（783/785）は画像で見ていない。
 

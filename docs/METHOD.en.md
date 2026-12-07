@@ -133,3 +133,55 @@ Agreement before correction (used for the judgement):
 | transcription of nos. 38–41 (one of two), independent reading of the key tables | Claude Sonnet |
 | transcription of nos. 38–42 (the other), independent reading of the key tables | OpenAI Codex (codex-cli 0.164.0-alpha.11.1, `-m gpt-6-astra`, `model_reasoning_effort=high`; the run logs do not name the model) |
 | choice of material, decision to publish | a person |
+
+## Check after publication (7 December 2026)
+- Origin: in ledger issue #1342, Brice Dudout compared an independent transcription (agreement 98.6, 98.5, 97.6, 98.4, 100%; 40 differing places), and Andrew Beling checked the table against F 474 image 22 (the alphabetical key) and judged the 40 places on the images. Both state that they worked with AI agents.
+- Images: full-size images from Alvin's IIPImage server (F 474 images 22 and 24; F 525 images 167–169, 172, 173, 175, 176, 178–183), cut out around each group or entry.
+- Readers: Claude read the cut-outs. OpenAI Codex (codex-cli 0.164.0-alpha.11.1, model gpt-6-astra, reasoning high) received the same cut-outs and only the instruction to write every group as seen, without guessing from context; it was given neither our values nor the other readings or proposals. In the four runs on the letters Codex executed no commands. In the run on the key it executed `pwd` and python to enlarge images in the cut-out folder, which held only the 12 images.
+- Rule for changes (set before reading): change only where Claude and Codex agree with each other and with the proposal; otherwise leave the value and list it in `docs/OPEN.en.md`.
+- Key table: 11 numbers changed (261, 291, 301, 364, 368, 557, 642, 683, 758, 813, 1016) to the reading of image 22 (same for Claude and Codex). 9, 761 and 1104 match the table on image 22 as well.
+- Letters: 15 of the 40 places changed. After the changes the key-shuffle control is 0/1000 for all four letters (real −2.076, −2.038, −2.081, −2.195; best shuffled −2.465, −2.439, −2.471, −2.458). The control on guessed values only: whole text 11/1000, local 9/1000.
+- The agreement figures in the README (second transcription of the letters, independent readings of the table) are the values before these changes. The comparisons were used to make the changes, so agreement after the changes is not given as an independent figure.
+
+| No. | Position | Before | Dudout | Beling | Claude (cut-out) | Codex (cut-out) | Changed to |
+|---|---|---|---|---|---|---|---|
+| 38 | 111 | 133 | 173 | 173 | 173 | 173 | 173 |
+| 38 | 182 | 3 | - | delete | beyond the leaf edge | 3 | — |
+| 38 | 224 | 845 | 847 | 847 | 847 | 84[7/9] | 847 |
+| 38 | 336 | 636 | 676 | 676 | 676 | 676 | 676 |
+| 38 | 384 | 713 | 717 | 713 | 713 | 713 | — |
+| 38 | 450 | 87 | 81 | 87? | 8[1/7] | 87 | — |
+| 38 | 501 | 173 | 177 | 173 | 1[7/3]3 | 173 | — |
+| 38 | 547 | 1152 | 1172 | 1172 | 1172 | 1172 | 1172 |
+| 38 | 634 | 773 | 777 | 773 | 773 | 773 | — |
+| 38 | 654 | 487 | 481 | 487? | 48[1/7] | 487 | — |
+| 38 | 744 | 579 | 529 | 579 | 579 | 579 | — |
+| 38 | 804 | 60 | 40 | 40 | 40 | 40 | 40 |
+| 38 | 946 | 436 | 476 | 476 | 476 | 476 | 476 |
+| 38 | 1016 | 804 | 814 | 8?4 | 814 | 804 | — |
+| 38 | 1058 | 133 | 177 | 133 | 1[3/7][3/7] | 133 | — |
+| 39 | 102 | 437 | 477 | 477 | 477 | 477 | 477 |
+| 39 | 116 | 553 | 573 | 573 | 573 | 573 | 573 |
+| 39 | 191 | 1189 | 1185 | 1189? | 118[5/9] | 1189 | — |
+| 39 | 305 | 501 | 561 | 561 | 561 | 561 | 561 |
+| 39 | 336 | 167 | 1167 | 1167 | 1167 | 116? | 1167 |
+| 39 | 352 | 635 | 675 | 675 | 675 | 675 | 675 |
+| 39 | 398 | 695 | 699 | 697 | 697 | 695 | — |
+| 40 | 2 | 20 | 2 | 2? | 2 (+ pale mark) | 2[8/?] | — |
+| 40 | 37 | 173 | 177 | 173 | 1[7/3]3 | 177 | — |
+| 40 | 182 | 463 | 467 | 463 | 463 | 463 | — |
+| 40 | 260 | 61 | 64 | 64 | 64 | 64 | 64 |
+| 40 | 278 | 346 | 946 | ?46 | [3/9]46 | 246 | — |
+| 40 | 284 | 705 | 765 | 765 | 765 | 765 | 765 |
+| 40 | 330 | 618 191 | 615 190 | 6?5 191 | 615 191 | 6[7/?]5 190 | 615? 191 |
+| 41 | 60 | 418 | 818 | 818 | 818 | 418 | — |
+| 41 | 81 | 263 | 283 | 2?3 | 2[6/8]3 | 243 | — |
+| 41 | 223 | 945 | 985 | 985 | 985 | 945 | — |
+| 41 | 393 | 267 | 287 | 287 | 287 | 247 | — |
+| 41 | 431 | 1158 | 1188 | 1188 | 1188 | 1144 | — |
+| 41 | 543 | 620 | 420 | 420 | 420 | 420 | 420 |
+| 41 | 545 | 525 | 825 | 825 | 825 | 425 | — |
+| 41 | 551 | 315 | 815 | 315 | [3/8]15 | 315 | — |
+| 41 | 674 | 525 | 825 | 825 | 825 | 425 | — |
+| 41 | 727 | 910 1143 1007 638 604 | - | dup | twice (182 foot, 183 head) | — | — |
+| 41 | 773 | 874 | 878 | [8?]78 | [8/0]78 | [8/?]74 | — |

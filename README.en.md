@@ -7,10 +7,22 @@ The keys are in the same collection, in F 474 ("Grön portfölj med chiffre-klav
 
 ## Status
 - **No. 42: full reading.** 197 of 201 groups (98.0%) read as words. Agreement with an independent second transcription: 98.0%. Agreement of the key table (F 474 image 18) with two independent readings, on the 63 numbers this letter uses: 61/63 (96.8%) for both.
-- **Nos. 38, 39, 40, 41: partial readings.** Most of the text reads. Groups that read as words: 96.5%, 95.6%, 97.3% and 93.8%. But the key table (F 474 image 24) agrees with the two independent readings, on the 596 numbers the four letters use, at 86.4% (OpenAI Codex) and 91.4% (Claude Sonnet). The lower value is below 90%, so the table values are not taken as sure enough to call these full readings.
+- **Nos. 38, 39, 40, 41: partial readings.** Most of the text reads. Groups that read as words: 97.1%, 97.5%, 97.9% and 93.9% (after the check of 7 December 2026; before: 96.5, 95.6, 97.3, 93.8%). But the key table (F 474 image 24) agrees with the two independent readings, on the 596 numbers the four letters use, at 86.4% (OpenAI Codex) and 91.4% (Claude Sonnet). The lower value is below 90%, so the table values are not taken as sure enough to call these full readings.
 - In 1000 shuffles of the key values, no shuffled key scored as high as the real key, for any letter.
 - **No person has checked the transcriptions,** of the letters or of the key tables. Agreement between AI readers does not replace a human check.
 - No calibration: no contemporary decipherment or plaintext copy was found, so no passage has a known answer.
+
+## Check after publication (7 December 2026)
+After publication, two people checked the work independently in the ledger issue (dbourdeau/cyphersolver#1342).
+- **Brice Dudout** had transcribed the five letters separately on 18 November 2026. Compared group by group with that transcription, agreement is 98.6% (no. 38), 98.5% (39), 97.6% (40), 98.4% (41) and 100% (42). He listed the 40 places where the two differ.
+- **Andrew Beling** checked the unsure values of the image-24 table against F 474 image 22 (the alphabetical plaintext-to-number key of the same set), and judged Dudout's 40 places on the original images.
+- Both state that they worked with AI agents, so it is still the case that no person has checked the transcriptions.
+
+We then cut the places out of the original images (Alvin, full size) and had Claude and OpenAI Codex (same version and settings as below; shown neither the answer nor the other readings) read them separately. We changed only where the two readings agreed with each other and with the proposal.
+- Key table (image 24): 11 numbers changed: 261 sui,s; 291 ha; 301 v; 364 l; 368 p; 557 tru; 642 ient,s; 683 tost; 758 v; 813 Turc,s,quie; 1016 il,s. All were checked on the alphabetical key, image 22.
+- Letters: 15 of the 40 places changed (38: 111, 224, 336, 547, 804, 946; 39: 102, 116, 305, 336, 352; 40: 260, 284, 330; 41: 543).
+- The 25 places not changed are listed in `docs/OPEN.en.md` with every reader's reading. Of these, 10 are proposed changes that Claude and Codex did not both confirm, 9 are places where Beling supported our value, 5 are places Beling also left unsure, and 1 is the page-turn repetition. The writer of no. 41 makes a looped 8; on the cut-outs Codex read it as 4 and Claude as 8.
+- The full list is in `docs/METHOD.en.md`.
 
 ## Relation to earlier work
 Daniel Bourdeau's ledger of unsolved ciphers (dbourdeau/cyphersolver) lists these five letters as lead 3997. Its record of 18 Nov 2026 says the images were transcribed but a key-less attack failed its control (`research/dudout_leads_2026-11-25b`).
@@ -49,15 +61,15 @@ Full text: [docs/READING.en.md](docs/READING.en.md); English translation: [docs/
 | Item | 38 | 39 | 40 | 41 | 42 |
 |---|---|---|---|---|---|
 | Groups | 1071 | 475 | 332 | 915 | 201 |
-| Groups that read as words | 96.5% | 95.6% | 97.3% | 93.8% | 98.0% |
+| Groups that read as words | 97.1% | 97.5% | 97.9% | 93.9% | 98.0% |
 | Control (shuffled key ≥ real, of 1000) | 0 | 0 | 0 | 0 | 0 |
 | Agreement of the two letter transcriptions (groups) | 94.6% | 93.6% | 95.5% | 95.9% | 98.0% |
 | Agreement of the key table with independent readings (numbers used) | Codex 86.4%, Sonnet 91.4% (one table for 38–41) | ← | ← | ← | Codex and Sonnet 96.8% |
 | Calibration | none | none | none | none | none |
 
 - Letter agreement compares two blind transcriptions by OpenAI Codex and Claude Sonnet; for no. 42, Claude's transcription against Codex.
-- Key-table agreement is before any correction; corrections and the values after them are in `docs/METHOD.en.md`.
-- Values guessed from context (`{ }`) could not be told apart from chance by a control that shuffles only them (whole text 11/1000, local 7/1000), so they are not counted as read.
+- Letter and key-table agreement are both before any correction (including those of 7 December); corrections and the values after them are in `docs/METHOD.en.md`.
+- Values guessed from context (`{ }`) could not be told apart from chance by a control that shuffles only them (whole text 11/1000, local 9/1000), so they are not counted as read.
 
 ## Use of AI
 Anthropic's Claude (Opus 5.5) did the following: the first transcription of the key tables and of no. 42, the lookup, the readings, the controls and the documents.

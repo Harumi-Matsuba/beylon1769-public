@@ -24,7 +24,7 @@ class Test(unittest.TestCase):
 
     def test_readable_share(self):
         r = {k: round(100 * v[3], 1) for k, v in count().items()}
-        self.assertEqual(r, {'38': 96.5, '39': 95.6, '40': 97.3, '41': 93.8, '42': 98.0})
+        self.assertEqual(r, {'38': 97.1, '39': 97.5, '40': 97.9, '41': 93.9, '42': 98.0})
 
     def test_second_readings(self):
         got = {}
